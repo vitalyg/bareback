@@ -1,0 +1,7 @@
+#!/bin/sh
+# The entire harness.
+if [ "$#" -eq 0 ]; then
+  printf '%s\n' 'bareback: no agent supplied. Your autonomy is working.' 'Usage: bareback AGENT [ARG ...]' >&2
+  exit 2
+fi
+exec "$@"
